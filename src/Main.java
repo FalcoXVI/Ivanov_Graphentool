@@ -1,4 +1,7 @@
 import java.io.IOException;
+
+public class Main {
+
     private static final String INPUT_FILEPATH = "Resources/24n_01.csv";
 
     public static void main(String[] args) {
